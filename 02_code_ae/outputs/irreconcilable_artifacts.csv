@@ -1,0 +1,6 @@
+Drug,Sweep (Table S3),Capsule (Fig 4),Retrained (best of 60)
+5-Fluorouracil,0.868 (off-grid),0.798,0.651
+Gemcitabine,0.594 (off-grid),0.610,0.491
+Temozolomide,0.751 (off-grid),0.753,0.656
+Sorafenib,0.631 (off-grid),0.743,0.671
+Cisplatin,0.652 (off-grid),0.663,0.643

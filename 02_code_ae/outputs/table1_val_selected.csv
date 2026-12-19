@@ -1,0 +1,6 @@
+Drug,Best Val AUROC,Test AUROC
+5-Fluorouracil,0.747,0.456
+Gemcitabine,0.718,0.344
+Temozolomide,0.771,0.536
+Sorafenib,0.804,0.473
+Cisplatin,0.749,0.537

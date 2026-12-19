@@ -1,0 +1,41 @@
+\begin{table}[h]
+\centering
+\caption{AUROC values and fractional remainders in parentheses ($\text{AUROC} \times D \bmod 1$) for the top 5 of 60 configurations, as published by the authors, ranked by mean test AUROC. Valid \texttt{roc\_auc\_score} outputs produce remainder 0 (or 0.5 with ties). Only the 1st-ranked configuration shows a constant, non-zero remainder for every drug. Remainders are calculated using unrounded values. Ranks 6--60 are omitted; all produce remainders of 0.}
+\label{tab:offgrid_suppl}
+\scriptsize
+\begin{tabular}{llc ccccc}
+\toprule
+Drug & $D$ & Rank & Run 1 & Run 2 & Run 3 & Run 4 & Run 5 \\
+\midrule
+5-Fl. & 110 & 1st & 0.853 \textcolor{red}{(.830)} & 0.835 \textcolor{red}{(.830)} & 0.853 \textcolor{red}{(.830)} & 0.889 \textcolor{red}{(.830)} & 0.908 \textcolor{red}{(.830)} \\
+ &  & 2nd & 0.636 (.000) & 0.673 (.000) & 0.718 (.000) & 0.745 (.000) & 0.709 (.000) \\
+ &  & 3rd & 0.664 (.000) & 0.718 (.000) & 0.700 (.000) & 0.636 (.000) & 0.736 (.000) \\
+ &  & 4th & 0.636 (.000) & 0.727 (.000) & 0.600 (.000) & 0.636 (.000) & 0.773 (.000) \\
+ &  & 5th & 0.627 (.000) & 0.700 (.000) & 0.727 (.000) & 0.627 (.000) & 0.664 (.000) \\
+\midrule
+Gem. & 529 & 1st & 0.614 \textcolor{red}{(.870)} & 0.591 \textcolor{red}{(.870)} & 0.582 \textcolor{red}{(.870)} & 0.578 \textcolor{red}{(.870)} & 0.607 \textcolor{red}{(.870)} \\
+ &  & 2nd & 0.433 (.000) & 0.558 (.000) & 0.595 (.000) & 0.571 (.000) & 0.520 (.000) \\
+ &  & 3rd & 0.405 (.000) & 0.577 (.000) & 0.616 (.000) & 0.531 (.000) & 0.388 (.000) \\
+ &  & 4th & 0.539 (.000) & 0.442 (.000) & 0.509 (.000) & 0.543 (.000) & 0.450 (.000) \\
+ &  & 5th & 0.469 (.000) & 0.541 (.000) & 0.580 (.000) & 0.384 (.000) & 0.478 (.000) \\
+\midrule
+Tem. & 529 & 1st & 0.764 \textcolor{red}{(.023)} & 0.756 \textcolor{red}{(.023)} & 0.762 \textcolor{red}{(.023)} & 0.751 \textcolor{red}{(.023)} & 0.722 \textcolor{red}{(.023)} \\
+ &  & 2nd & 0.679 (.000) & 0.614 (.000) & 0.667 (.000) & 0.667 (.000) & 0.648 (.000) \\
+ &  & 3rd & 0.679 (.000) & 0.660 (.000) & 0.669 (.000) & 0.639 (.000) & 0.624 (.000) \\
+ &  & 4th & 0.720 (.000) & 0.605 (.000) & 0.647 (.000) & 0.631 (.000) & 0.665 (.000) \\
+ &  & 5th & 0.611 (.000) & 0.650 (.000) & 0.673 (.000) & 0.667 (.000) & 0.667 (.000) \\
+\midrule
+Sor. & 169 & 1st & 0.597 \textcolor{red}{(.957)} & 0.639 \textcolor{red}{(.957)} & 0.639 \textcolor{red}{(.957)} & 0.639 \textcolor{red}{(.957)} & 0.639 \textcolor{red}{(.957)} \\
+ &  & 2nd & 0.515 (.000) & 0.574 (.000) & 0.604 (.000) & 0.615 (.000) & 0.568 (.000) \\
+ &  & 3rd & 0.550 (.000) & 0.580 (.000) & 0.538 (.000) & 0.562 (.000) & 0.527 (.000) \\
+ &  & 4th & 0.509 (.000) & 0.568 (.000) & 0.568 (.000) & 0.538 (.000) & 0.538 (.000) \\
+ &  & 5th & 0.509 (.000) & 0.568 (.000) & 0.527 (.000) & 0.592 (.000) & 0.515 (.000) \\
+\midrule
+Cis. & 400 & 1st & 0.612 \textcolor{red}{(.800)} & 0.552 \textcolor{red}{(.800)} & 0.717 \textcolor{red}{(.800)} & 0.717 \textcolor{red}{(.800)} & 0.660 \textcolor{red}{(.800)} \\
+ &  & 2nd & 0.540 (.000) & 0.615 (.000) & 0.658 (.000) & 0.658 (.000) & 0.580 (.000) \\
+ &  & 3rd & 0.575 (.000) & 0.642 (.000) & 0.625 (.000) & 0.650 (.000) & 0.552 (.000) \\
+ &  & 4th & 0.482 (.000) & 0.582 (.000) & 0.440 (.000) & 0.772 (.000) & 0.660 (.000) \\
+ &  & 5th & 0.502 (.000) & 0.765 (.000) & 0.590 (.000) & 0.550 (.000) & 0.520 (.000) \\
+\bottomrule
+\end{tabular}
+\end{table}
